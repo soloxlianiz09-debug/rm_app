@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo ok",
+  "buildCommand": "git clone https://github.com/flutter/flutter.git -b stable --depth 1 && flutter/bin/flutter create . --platforms web --project-name rm_app && flutter/bin/flutter build web",
+  "outputDirectory": "build/web"
+}
